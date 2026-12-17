@@ -2,7 +2,7 @@
 <h3 align="center">AI & Data Science undergraduate who likes building useful things</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=520&lines=BSc+(Hons)+AI+%26+Data+Science;IIT+Colombo+%C3%97+Robert+Gordon+University;Building+Windows+apps+in+Rust+%26+TypeScript" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=520&lines=BSc+(Hons)+AI+%26+Data+Science;IIT+Colombo+%C3%97+Robert+Gordon+University;Building+open-source+tools+for+Sri+Lanka+and+beyond" alt="Typing intro" />
 </p>
 
 <p align="center">
@@ -15,7 +15,8 @@
 
 - 🎓 Studying **BSc (Hons) AI & Data Science** at **IIT Colombo**, affiliated with **Robert Gordon University**
 - 🤖 Interested in AI, creative tech, and building things that matter
-- 🛠️ Building local-first Windows tools in **Rust** and **TypeScript**
+- 🛠️ Building open-source, local-first tools in **TypeScript**, **Python**, **Go** and **Rust**
+- 🇱🇰 Making Sri Lankan data and the Sinhala language easier to use in software
 - 🌱 Always learning something new
 
 ### 🚀 Featured projects
@@ -24,6 +25,12 @@
 |---|---|---|
 | [**Viduliya**](https://github.com/Thinuda-GIT/Viduliya) | Tracks electricity use and cost per device at Sri Lanka's PUCSL tariff: live PC power, appliance timers, bill projection and price-cliff warnings | TypeScript |
 | [**OTX.GNG**](https://github.com/Thinuda-GIT/otx-gng) | Free, honest, measurable game boosting for Windows 10/11 | Rust |
+| [**singlish-kit**](https://github.com/Thinuda-GIT/singlish-kit) | Type Sinhala in Singlish and convert FM/DL legacy font text to Unicode. [Try it in the browser](https://thinuda-git.github.io/singlish-kit/) | TypeScript |
+| [**lanka-calendar**](https://github.com/Thinuda-GIT/lanka-calendar) | Sri Lanka public, bank, mercantile and Poya holidays as JSON, CSV and iCal, with Python and JS packages. [See this year's holidays](https://thinuda-git.github.io/lanka-calendar/) | Python, JavaScript |
+| [**ledgerly**](https://github.com/Thinuda-GIT/ledgerly) | Private, offline expense and budget tracker that keeps your data on your device, with LKR support. [Open the app](https://thinuda-git.github.io/ledgerly/) | TypeScript, Svelte |
+| [**storyreel**](https://github.com/Thinuda-GIT/storyreel) | Turns a story file, pictures and a voice-over into a 9:16 video with word-by-word captions, locally with ffmpeg | Python |
+| [**tidyup**](https://github.com/Thinuda-GIT/tidyup) | Cleans up messy Downloads and Desktop folders with simple rules, a preview first, and one-command undo | Go |
+| [**repolish**](https://github.com/Thinuda-GIT/repolish) | Scores any repo against a star-ready checklist and adds the missing files, as a CLI or a GitHub Action | TypeScript |
 
 ### 🧰 Tech stack
 
@@ -31,6 +38,8 @@
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
+  <img src="https://img.shields.io/badge/Svelte-FF3E00?style=for-the-badge&logo=svelte&logoColor=white" alt="Svelte" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows" />
