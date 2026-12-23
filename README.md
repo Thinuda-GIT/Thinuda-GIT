@@ -15,7 +15,7 @@
 
 - 🎓 Studying **BSc (Hons) AI & Data Science** at **IIT Colombo**, affiliated with **Robert Gordon University**
 - 🤖 Interested in AI, creative tech, and building things that matter
-- 🛠️ Building open-source, local-first tools in **TypeScript**, **Python**, **Go** and **Rust**
+- 🛠️ Building open-source, local-first tools in **TypeScript**, **JavaScript**, **Python**, **Go** and **Rust**
 - 🇱🇰 Making Sri Lankan data and the Sinhala language easier to use in software
 - 🌱 Always learning something new
 
@@ -31,6 +31,11 @@
 | [**storyreel**](https://github.com/Thinuda-GIT/storyreel) | Turns a story file, pictures and a voice-over into a 9:16 video with word-by-word captions, locally with ffmpeg | Python |
 | [**tidyup**](https://github.com/Thinuda-GIT/tidyup) | Cleans up messy Downloads and Desktop folders with simple rules, a preview first, and one-command undo | Go |
 | [**repolish**](https://github.com/Thinuda-GIT/repolish) | Scores any repo against a star-ready checklist and adds the missing files, as a CLI or a GitHub Action | TypeScript |
+| [**wontopen**](https://github.com/Thinuda-GIT/wontopen) | Tells you why a file won't open, such as a download that stopped early or a wrong file name, and what to do next. [Check a file](https://thinuda-git.github.io/wontopen/) | JavaScript |
+| [**dateclash**](https://github.com/Thinuda-GIT/dateclash) | Checks an exam, meeting or event date against religious and cultural holidays, and suggests clear days nearby. [Check a date](https://thinuda-git.github.io/dateclash/) | JavaScript |
+| [**grayproof**](https://github.com/Thinuda-GIT/grayproof) | Shows if a chart will still make sense when printed in black and white, and can fix its colors. [Check a chart](https://thinuda-git.github.io/grayproof/) | JavaScript |
+| [**adapter-drawer**](https://github.com/Thinuda-GIT/adapter-drawer) | Finds which old power adapter is safe to use with which device, and explains why. [Open the app](https://thinuda-git.github.io/adapter-drawer/) | JavaScript |
+| [**rampfit**](https://github.com/Thinuda-GIT/rampfit) | Shows which wheelchair ramp layouts fit your space, drawn to scale. [Try your space](https://thinuda-git.github.io/rampfit/) | JavaScript |
 
 ### 🧰 Tech stack
 
@@ -38,6 +43,7 @@
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
   <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
   <img src="https://img.shields.io/badge/Svelte-FF3E00?style=for-the-badge&logo=svelte&logoColor=white" alt="Svelte" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
