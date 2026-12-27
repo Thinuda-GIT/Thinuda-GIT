@@ -9,6 +9,12 @@
   <img src="https://komarev.com/ghpvc/?username=Thinuda-GIT&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
 </p>
 
+<p align="center">
+  <a href="https://thinuda-git.github.io/a-little-bouquet/">
+    <img src="assets/bouquet.gif" width="420" alt="A blue butterfly circles upward while a bouquet of pink lilies and roses, made of tiny letters, opens beneath it" />
+  </a>
+</p>
+
 ---
 
 ### 🙋 About me
