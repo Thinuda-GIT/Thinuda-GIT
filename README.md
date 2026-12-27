@@ -10,9 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://thinuda-git.github.io/a-little-bouquet/">
-    <img src="assets/bouquet.gif" width="420" alt="A blue butterfly circles upward while a bouquet of pink lilies and roses, made of tiny letters, opens beneath it" />
-  </a>
+  <img src="assets/rickroll.gif" width="100%" alt="ASCII art rickroll: a singer with a ginger quiff and a long coat dances in front of glowing arches, then sings into a microphone" />
 </p>
 
 ---
