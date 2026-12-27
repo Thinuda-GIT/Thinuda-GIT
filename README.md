@@ -13,6 +13,10 @@
   <img src="assets/rickroll.gif" width="100%" alt="ASCII art rickroll: a singer with a ginger quiff and a long coat dances in front of glowing arches, then sings into a microphone" />
 </p>
 
+<p align="center">
+  <img src="assets/embrace.gif" width="100%" alt="Letter art: a figure in a long dark coat holds a figure made of black letters on paper, in front of a burning orange cathedral" />
+</p>
+
 ---
 
 ### 🙋 About me
